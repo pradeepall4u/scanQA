@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scan QA Form</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: 
+	linear-gradient(
+            rgba(255, 255, 255, 0.80),   
+            rgba(255, 255, 255, 0.80)
+        ),
+            url("https://res.cloudinary.com/scan-com/image/asset/c_fill,f_auto,h_752/mri-2-hero-43914d8daff642b2046597522dfa6f4c.jpg")
+            center / cover no-repeat;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    /* ===== PAGE TITLE ===== */
+    .page-title {
+        font-size: 42px;
+        font-weight: 800;
+        padding: 40px 30px 10px;
+    }
+
+    /* ===== MAIN CONTAINER ===== */
+    .qa-wrapper {
+        display: flex;
+        gap: 25px;
+	
+        padding: 0 30px 30px;
+        height: calc(100vh - 175px);
+        box-sizing: border-box;
+    }
+
+    /* ===== CARDS ===== */
+    .card {
+        background: rgba(255,255,255,0.20);
+        border-radius: 8px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+        padding: 25px;
+        overflow-y: auto;
+    }
+
+    .left-card {
+        width: 32%;
+        margin-top: 1%;
+    }
+
+    .right-card {
+        width: 68%;
+        margin-top: 1%;
+    }
+
+    h2, h3 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+
+    /* ===== FORM ROW LAYOUT ===== */
+    .form-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+    }
+
+    .form-row label {
+        width: 280px;
+        font-weight: 500;
+        white-space: nowrap;
+    }
+
+    .form-row select,
+    .form-row input {
+        width: 160px;
+        margin-right: 14px;
+    }
+
+    .form-row textarea {
+        margin-left: auto;
+        width: 520px;
+        height: 26px;
+        resize: none;
+    }
+
+    /* LEFT PANEL INPUT WIDTHS */
+    .left-card .form-row select,
+    .left-card .form-row input {
+        width: 220px;
+    }
+
+    .button-submit{
+            /* display: block; */
+            margin: 20px auto;
+            padding: 10px 20px; 
+            font-size: 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    .button-reset{
+            /* display: block; */
+            margin: 20px auto;
+            padding: 10px 20px; 
+            font-size: 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }    
+</style>
+</head>
+
+<body>
+    
+    <div class="page-title">Scan QA Form</div>
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLSckZ56ncLBOknXPrAKzAV3D50W7A-MjBvVxOXs_4fRXmOJbmg/formResponse" method="POST" target="_blank">
+    <div class="qa-wrapper">
+
+        <!-- LEFT PANEL -->
+        <div class="card left-card">
+            <h2>Basic Details</h2>
+
+            <div class="form-row">
+                <label for="entry.907387268">Type of Evaluation:</label>
+                <select name="entry.907387268">
+                    <option>Regular Evaluation</option>
+                    <option>Calibration Evaluation</option>
+                    <option>Test Evaluation</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1881865499">Name of the Scheduler:</label>
+                <input type="text" name="entry.1881865499" placeholder="Scheduler Name">
+            </div>
+
+            <div class="form-row">
+                <label for="entry.2069258665">Evaluator:</label>
+                <input type="text" name="entry.2069258665" placeholder="Evaluator Name">
+            </div>
+            
+            <div class="form-row">
+                <label for="entry.22026628">Call Type:</label>
+                <select name="entry.22026628">
+                    <option>Inbound</option>
+                    <option>Outbound</option>
+                    <option>Voice Mail</option>
+                    <option>Follow-up</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.514394687">Market:</label>
+                <select name="entry.514394687">
+                    <option value="Texas Diagnostic Radiology"> Texas Diagnostic Radiology </option>
+                    <option value="Advanced Imaging Centers"> Advanced Imaging Centers </option>
+                    <option value="Northeast Imaging"> Northeast Imaging</option>
+                    <option value="Ohio Advanced Imaging"> Ohio Advanced Imaging</option>
+                    <option value="East Coast Radiology"> East Coast Radiology</option>
+                    <option value="Premier Imaging"> Premier Imaging</option>
+                    <option value="Golden Pacific Imaging"> Golden Pacific Imaging</option>
+                    <option value="Rocky Mountain Imaging"> Rocky Mountain Imaging</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1236924843">Appointment Scheduled?</label>
+                <select name="entry.1236924843">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.888499400">Call Date:</label>
+                <input type="date" name="entry.888499400">
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1577916028">Patient Name:</label>
+                <input type="text" placeholder="Patient Name" name="entry.1577916028">
+            </div>
+
+            <div class="form-row">
+                <label for="entry.2108918676">Call ID:</label>
+                <input type="text" placeholder="Call_ID" name="entry.2108918676">
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="card right-card">
+            <h3 style="font-size: x-large;">Evaluation Form</h3>
+
+            <div class="form-row">
+                <label for="entry.1365252030">Proper Introduction:</label>
+                <select name="entry.1365252030"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1774958834"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1734339375">Verify Patient Info:</label>
+                <select name="entry.1734339375"><option>Yes</option><option>No</option><option>Partial</option></select>
+                <textarea placeholder="Comments" name="entry.2048061894"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.956550074">Incident Type / Payor Type:</label>
+                <select name="entry.956550074"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1744389124"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1526781207">Follows Call / Interaction Script:</label>
+                <select name="entry.1526781207"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1963507072"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1690448623">Proper Use of Tools and Systems:</label>
+                <select name="entry.1690448623"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1189436395"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.779261742">Notes:</label>
+                <select name="entry.779261742"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1502666501"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1273221347">PFR Disclosure (workflow):</label>
+                <select name="entry.1273221347"><option>Yes</option><option>No</option><option>NA</option></select>
+                <textarea placeholder="Comments" name="entry.393004508"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.160691579">Active Listening:</label>
+                <select name="entry.160691579"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.747938503"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1702174326">Acknowledge Needs:</label>
+                <select name="entry.1702174326"><option>Yes</option><option>No</option><option>NA</option></select>
+                <textarea placeholder="Comments" name="entry.1668693060"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1311119065">Empathy - Customer Compassion:</label>
+                <select name="entry.1311119065"><option>Yes</option><option>No</option><option>NA</option></select>
+                <textarea placeholder="Comments" name="entry.709240618"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1298249331">Tone of Voice:</label>
+                <select name="entry.1298249331"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.888736773"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.664328104">Hold & Dead Air Control:</label>
+                <select name="entry.664328104"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.922460562"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.380326767">Use of internal jargon:</label>
+                <select name="entry.380326767"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1993002240"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.29179530">Correct Grammatical Expressions:</label>
+                <select name="entry.29179530"><option>Yes</option><option>No</option><option>Partial</option></select>
+                <textarea placeholder="Comments" name="entry.883253843"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.921780642">Interaction Control:</label>
+                <select name="entry.921780642"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.485551948"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.399020140">Resolution Reason:</label>
+                <select name="entry.399020140"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1103134872"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.1175822117">Resolution follow-up:</label>
+                <select name="entry.1175822117"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1126340164"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="entry.924497018">Call Closure:</label>
+                <select name="entry.924497018"><option>Yes</option><option>No</option></select>
+                <textarea placeholder="Comments" name="entry.1375664760"></textarea>
+            </div>
+
+            <button type="submit" class="button-submit">Submit</button>
+            <button type="reset" class="button-reset">Reset</button>
+        </div>
+
+    </div>
+    </form>
+    <p style="text-align: center;"> Submit New Schedulers</p>
+</body>
+</html>
